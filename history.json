@@ -887,5 +887,10 @@
     "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
     "https://masimshahzad.medium.com/oauth-account-hijacking-the-dirty-dancing-token-leak-ef718c358d9a?source=rss------bug_bounty-5",
     "https://masimshahzad.medium.com/cox-authorization-bypass-that-exposed-millions-of-modems-3e179ac8f590?source=rss------bug_bounty-5",
-    "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+    "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "https://medium.com/@noobsechunter/did-the-developers-vibe-code-this-a-security-finding-0ebfac984f54?source=rss------bug_bounty-5",
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "https://masimshahzad.medium.com/toyota-auth-bypass-admin-of-a-global-supplier-portal-f91a16539c5b?source=rss------bug_bounty-5",
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
 ]

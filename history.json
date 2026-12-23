@@ -961,5 +961,10 @@
     "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     "https://nitingavhane.medium.com/authentication-vs-authorization-bugs-the-flaws-that-lead-to-account-takeover-ed36983c450c?source=rss------bug_bounty-5",
     "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-    "https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a?source=rss------bug_bounty-5"
+    "https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a?source=rss------bug_bounty-5",
+    "https://portswigger.net/research/xss-golfing-with-ai",
+    "https://nitingavhane.medium.com/ssrf-explained-from-a-simple-url-parameter-to-cloud-metadata-exposure-d9f56a37771e?source=rss------bug_bounty-5",
+    "https://medium.com/@psaibtech/your-github-oidc-token-looks-secure-but-is-your-cloud-iam-policy-trusting-the-right-identity-a2efc02070e0?source=rss------bug_bounty-5",
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
 ]

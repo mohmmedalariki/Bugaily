@@ -976,5 +976,10 @@
     "https://nitingavhane.medium.com/sql-injection-still-works-modern-detection-techniques-for-web-pentesters-3f7017e46ce0?source=rss------bug_bounty-5",
     "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://medium.com/@akashmotkar001/p2-broken-object-level-authorization-bola-through-api-parameter-manipulation-ca2e2e168133?source=rss------bug_bounty-5",
+    "https://medium.com/@daoud_youssef/zero-clicks-zero-permissions-silent-webview-exploitation-arbitrary-file-write-in-react-native-6d8fb650dce4?source=rss------bug_bounty-5"
 ]

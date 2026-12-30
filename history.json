@@ -1,7 +1,4 @@
 [
-    "https://www.reddit.com/r/bugbounty/comments/1u8rk3h/graphql_controlled_resource_exhaustion_data/",
-    "https://www.reddit.com/r/bugbounty/comments/1u8w5im/found_a_classic_supabase_rls_misconfig_promoted/",
-    "https://thehackernews.com/2026/06/junior-hacker-used-tailscale-and.html",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-office-apps-launch-issues-after-june-updates/",
     "https://thehackernews.com/2026/06/adversarial-exposure-validation-turns.html",
     "https://www.intigriti.com/blog/business-insights/using-ai-the-smart-way-interview-with-cristian-zot-cristivlad25",
@@ -996,5 +993,10 @@
     "https://masimshahzad.medium.com/cloudflare-authorization-bypass-6k-email-routing-flaw-478044b3151e?source=rss------bug_bounty-5",
     "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
     "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "https://masimshahzad.medium.com/roblox-account-takeover-risk-from-an-abandoned-subdomain-04ebf02907c3?source=rss------bug_bounty-5",
+    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "https://masimshahzad.medium.com/mozilla-authentication-bypass-4k-offboarding-flaw-cdf892420d68?source=rss------bug_bounty-5"
 ]

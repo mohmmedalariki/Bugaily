@@ -1,9 +1,4 @@
 [
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-office-apps-launch-issues-after-june-updates/",
-    "https://thehackernews.com/2026/06/adversarial-exposure-validation-turns.html",
-    "https://www.intigriti.com/blog/business-insights/using-ai-the-smart-way-interview-with-cristian-zot-cristivlad25",
-    "https://www.bleepingcomputer.com/news/security/malicious-jetbrains-marketplace-plugins-steal-ai-api-keys-from-developers/",
-    "https://medium.com/@ankitsingh787478/a-premium-feature-bypass-hidden-behind-a-single-boolean-parameter-1a37b1e5172a?source=rss------bug_bounty-5",
     "https://www.bleepingcomputer.com/news/security/new-rokarolla-android-malware-targets-217-banking-crypto-apps/",
     "https://thehackernews.com/2026/06/the-top-10-attack-surface-exposures-in.html",
     "https://www.reddit.com/r/bugbounty/comments/1u7wg7f/why_japans_ipa_vulnerability_reporting_process_is/",
@@ -998,5 +993,10 @@
     "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
     "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
     "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-    "https://masimshahzad.medium.com/mozilla-authentication-bypass-4k-offboarding-flaw-cdf892420d68?source=rss------bug_bounty-5"
+    "https://masimshahzad.medium.com/mozilla-authentication-bypass-4k-offboarding-flaw-cdf892420d68?source=rss------bug_bounty-5",
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "https://medium.com/@cyb3rD1vvya/beyond-the-bounties-what-2026-taught-me-as-a-security-researcher-85709a6e94c8?source=rss------bug_bounty-5",
+    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
 ]

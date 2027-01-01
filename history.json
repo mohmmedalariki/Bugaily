@@ -1,9 +1,4 @@
 [
-    "https://www.bleepingcomputer.com/news/security/new-rokarolla-android-malware-targets-217-banking-crypto-apps/",
-    "https://thehackernews.com/2026/06/the-top-10-attack-surface-exposures-in.html",
-    "https://www.reddit.com/r/bugbounty/comments/1u7wg7f/why_japans_ipa_vulnerability_reporting_process_is/",
-    "https://www.bleepingcomputer.com/news/security/fortibleed-leak-exposes-fortinet-vpn-credentials-for-73-000-devices/",
-    "https://thehackernews.com/2026/06/crypto-clipper-campaign-abuses-fake.html",
     "https://www.reddit.com/r/bugbounty/comments/1u8q1ps/oauth_bugs/",
     "https://osintteam.blog/i-found-a-bug-that-looks-harmless-but-can-still-get-you-paid-266eb632e1af?source=rss------bug_bounty-5",
     "https://medium.com/@Lelouchzero/from-subdomain-takeovers-to-a-critical-race-condition-on-shopify-b0ce36a3385a?source=rss------bug_bounty-5",
@@ -998,5 +993,10 @@
     "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
     "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
     "https://medium.com/@cyb3rD1vvya/beyond-the-bounties-what-2026-taught-me-as-a-security-researcher-85709a6e94c8?source=rss------bug_bounty-5",
-    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "https://masimshahzad.medium.com/semrush-oauth-bypass-lookalike-domain-token-risk-379a8ffd6365?source=rss------bug_bounty-5",
+    "https://medium.com/@joaopedrorpaiva/a-hidden-field-a-legacy-formatter-and-a-remote-shell-anatomy-of-a-magicajax-net-rce-9b8364d0ae87?source=rss------bug_bounty-5",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
 ]

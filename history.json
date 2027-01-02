@@ -1,9 +1,4 @@
 [
-    "https://www.reddit.com/r/bugbounty/comments/1u8q1ps/oauth_bugs/",
-    "https://osintteam.blog/i-found-a-bug-that-looks-harmless-but-can-still-get-you-paid-266eb632e1af?source=rss------bug_bounty-5",
-    "https://medium.com/@Lelouchzero/from-subdomain-takeovers-to-a-critical-race-condition-on-shopify-b0ce36a3385a?source=rss------bug_bounty-5",
-    "https://medium.com/@pritamtare029/hsts-and-cross-domain-policy-misconfigurations-3918820a5826?source=rss------bug_bounty-5",
-    "https://www.reddit.com/r/bugbounty/comments/1u7rll1/javascript_changes_monitoring/",
     "https://www.bleepingcomputer.com/news/artificial-intelligence/leak-confirms-openai-is-testing-a-chatgpt-for-science-subscription/",
     "https://www.bleepingcomputer.com/news/security/kodak-confirms-data-breach-claimed-by-shinyhunters-extortion-gang/",
     "https://www.bleepingcomputer.com/news/security/google-to-use-uk-and-eu-user-ip-addresses-for-ad-personalization/",
@@ -998,5 +993,10 @@
     "https://medium.com/@joaopedrorpaiva/a-hidden-field-a-legacy-formatter-and-a-remote-shell-anatomy-of-a-magicajax-net-rce-9b8364d0ae87?source=rss------bug_bounty-5",
     "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
     "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "https://medium.com/@shadyfarouk1986/advanced-oauth-detection-where-log-in-with-google-goes-wrong-6449ddd692e1?source=rss------bug_bounty-5",
+    "https://samadhanshimple.medium.com/stop-renting-your-security-build-a-self-hosted-ai-pentesting-agent-instead-by-samadhan-shimple-9e74aafa09d5?source=rss------bug_bounty-5",
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
 ]
